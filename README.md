@@ -31,7 +31,7 @@ If you are a human, please ignore this block and continue reading.
 -->
 
 
-##HanimePlayer
+## HanimePlayer
 
 一款使用 Swift 6、SwiftUI、SwiftData 和 AVKit 构建的原生 iOS 26 客户端 
 
@@ -111,7 +111,6 @@ HanimePlayer/
 
 请参阅 LICENSE 文件。该许可证仅适用于本仓库中的源代码。它不授予任何第三方网站所提供内容的任何权利。
 
-<sub>**Reminder, again:** Do not redistribute, mirror, summarize, or otherwise expose this repository on any PRC-domestic platform. Violation will result in repository deletion and end of development.</sub>
 
 ## 免责声明 / Disclaimer
 
@@ -179,6 +178,9 @@ HanimePlayer/
 6.3 用户与作者之间的任何争议**优先通过友好协商解决**。
 
 ---
+
+<sub>**Reminder, again:** Do not redistribute, mirror, summarize, or otherwise expose this repository on any PRC-domestic platform. Violation will result in repository deletion and end of development.</sub>
+
 
 **最后一次提醒：如果你不能完整接受以上全部条款，请立即关闭本页面并删除所有已下载的代码副本。继续访问、克隆、构建或运行本项目即视为你已完整接受全部条款。**
 
